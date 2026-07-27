@@ -101,11 +101,13 @@ foreach my $scr ( @scripts ) {
 	} 
 
 	print " $ires\n";
+	print "##[group] log\n";
 	print "----info------------------\n";
 	system "cat", "$wp/info.yaml";
 	print "----selfcheck-------------\n";
 	system "cat", "$wp/selfcheck.log";
 	$result=-1;
+	print "##[endgroup]\n";
 }
 if ( $mdres !~ m/:$/ ) {
 	$mdres .= ':x:';
