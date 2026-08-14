@@ -1,0 +1,1162 @@
+---
+scripts:
+  0x0st:
+    filename: 0x0st
+    moduls:
+      - LWP::UserAgent
+      - HTTP::Request::Common
+    selfcheck: 1
+  8-ball:
+    filename: 8-ball
+  Cirssi:
+    filename: Cirssi
+  UNIBG-autoident:
+    filename: UNIBG-autoident
+  accent:
+    filename: accent
+  account-notify:
+    filename: account-notify
+  accountname:
+    filename: accountname
+  ack:
+    filename: ack
+  act:
+    filename: act
+  act_fifo:
+    filename: act_fifo
+  active_notice:
+    filename: active_notice
+  active_notify:
+    filename: active_notify
+  activity_file:
+    filename: activity_file
+  adv_windowlist:
+    filename: adv_windowlist
+  ai:
+    filename: ai
+  aidle:
+    filename: aidle
+  akftp:
+    filename: akftp
+  alame:
+    filename: alame
+  amarok_ssh:
+    filename: amarok_ssh
+  amaroknp:
+    filename: amaroknp
+  anames:
+    filename: anames
+  anotherway:
+    filename: anotherway
+  antiplenk:
+    filename: antiplenk
+  apm:
+    filename: apm
+  armeija:
+    filename: armeija
+  ascii:
+    filename: ascii
+  aspell:
+    filename: aspell
+  aspell_complete:
+    filename: aspell_complete
+  auth_quakenet:
+    filename: auth_quakenet
+  auto_whois:
+    filename: auto_whois
+  autoaway:
+    filename: autoaway
+  autochannel:
+    filename: autochannel
+  autoclearinput:
+    filename: autoclearinput
+  autocycle:
+    filename: autocycle
+  autolimit:
+    filename: autolimit
+  autonickprefix:
+    filename: autonickprefix
+  autoop:
+    filename: autoop
+  autoopper:
+    filename: autoopper
+  autorealname:
+    filename: autorealname
+  autorejoin:
+    filename: autorejoin
+  autorejoinpunish:
+    filename: autorejoinpunish
+  autoreminder:
+    filename: autoreminder
+  autorun_scripts:
+    filename: autorun_scripts
+  autostuff:
+    filename: autostuff
+  autoversion:
+    filename: autoversion
+  autovoice:
+    filename: autovoice
+  autowho:
+    filename: autowho
+  autowhois:
+    filename: autowhois
+  autowhois_simple:
+    filename: autowhois_simple
+  autowrap:
+    filename: autowrap
+  away:
+    filename: away
+  away2web:
+    filename: away2web
+  away_hilight_notice:
+    filename: away_hilight_notice
+  away_verbose:
+    filename: away_verbose
+  awaybar:
+    filename: awaybar
+  awaylogcnt:
+    filename: awaylogcnt
+  awayproxy:
+    filename: awayproxy
+  badword:
+    filename: badword
+  ban:
+    filename: ban
+  banaffects:
+    filename: banaffects
+  bandwidth:
+    filename: bandwidth
+  bansearch:
+    filename: bansearch
+  bantime:
+    filename: bantime
+  beep:
+    filename: beep
+  beep_beep:
+    filename: beep_beep
+  beepaway:
+    filename: beepaway
+  beforespace:
+    filename: beforespace
+  bestoiber:
+    filename: bestoiber
+  betterlist:
+    filename: betterlist
+  bgta-rp:
+    filename: bgta-rp
+  binary:
+    filename: binary
+  binary_time:
+    filename: binary_time
+  bitlbee_blist:
+    filename: bitlbee_blist
+  bitlbee_hide_password:
+    filename: bitlbee_hide_password
+  bitlbee_join_notice:
+    filename: bitlbee_join_notice
+  bitlbee_nick_change:
+    filename: bitlbee_nick_change
+  bitlbee_tab_completion:
+    filename: bitlbee_tab_completion
+  bitlbee_timestamp:
+    filename: bitlbee_timestamp
+  bitlbee_typing_notice:
+    filename: bitlbee_typing_notice
+  blowjob:
+    filename: blowjob
+  bmi:
+    filename: bmi
+  boinc:
+    filename: boinc
+  buf:
+    filename: buf
+  buffer:
+    filename: buffer
+  calc:
+    filename: calc
+  callerid:
+    filename: callerid
+  cap:
+    filename: cap
+  cap-extjoin:
+    filename: cap-extjoin
+  cap_sasl:
+    filename: cap_sasl
+  cap_sasl_fail:
+    filename: cap_sasl_fail
+  centericq:
+    filename: centericq
+  cgrep:
+    filename: cgrep
+  chanact:
+    filename: chanact
+  chanfull:
+    filename: chanfull
+  chanfull_duden:
+    filename: chanfull_duden
+  chanpeak:
+    filename: chanpeak
+  chansearch:
+    filename: chansearch
+    moduls:
+      - LWP::Protocol::https
+      - LWP::UserAgent
+      - HTML::Entities
+    selfcheck: 1
+  chanshare:
+    filename: chanshare
+  chansort:
+    filename: chansort
+  chansort_configurable:
+    filename: chansort_configurable
+  chansync:
+    filename: chansync
+  chops:
+    filename: chops
+  cleanpublic:
+    filename: cleanpublic
+  clearable:
+    filename: clearable
+  clipboard:
+    filename: clipboard
+  clones:
+    filename: clones
+  clones_scanner:
+    filename: clones_scanner
+  cmdind:
+    filename: cmdind
+  cmpchans:
+    filename: cmpchans
+  cmus:
+    filename: cmus
+  colon_emoji:
+    filename: colon_emoji
+  colorize_nicks:
+    filename: colorize_nicks
+  colorkick:
+    filename: colorkick
+  colormap:
+    filename: colormap
+  colorswap:
+    filename: colorswap
+  complete_at:
+    filename: complete_at
+  complete_lastspoke:
+    filename: complete_lastspoke
+  conceal:
+    filename: conceal
+  connectcmd:
+    filename: connectcmd
+  copy:
+    filename: copy
+  countdown:
+    filename: countdown
+  country:
+    filename: country
+  cp1250_kick:
+    filename: cp1250_kick
+  crapbuster:
+    filename: crapbuster
+  credstore:
+    filename: credstore
+  cron:
+    filename: cron
+  ctrlact:
+    filename: ctrlact
+  cubes:
+    filename: cubes
+  cwho:
+    filename: cwho
+  dancer_forwardfix:
+    filename: dancer_forwardfix
+  dau:
+    filename: dau
+  dcc_ip:
+    filename: dcc_ip
+  dccmove:
+    filename: dccmove
+  dccrelay:
+    filename: dccrelay
+  dccself:
+    filename: dccself
+  dccstat:
+    filename: dccstat
+  deadbeef:
+    filename: deadbeef
+  defaultchanmode:
+    filename: defaultchanmode
+  dejunk:
+    filename: dejunk
+  dejunk-v1.1:
+    filename: dejunk-v1.1
+  desktop-notify:
+    filename: desktop-notify
+  df:
+    filename: df
+  dice:
+    filename: dice
+  dice_concise:
+    filename: dice_concise
+  dictcomplete:
+    filename: dictcomplete
+  dim_nicks:
+    filename: dim_nicks
+  ding:
+    filename: ding
+  discord_unbridge:
+    filename: discord_unbridge
+  discord_unhilight:
+    filename: discord_unhilight
+  dispatch:
+    filename: dispatch
+  dns:
+    filename: dns
+  doc:
+    filename: doc
+  doublefilter:
+    filename: doublefilter
+  dr_who:
+    filename: dr_who
+  dss:
+    filename: dss
+  dtach_away:
+    filename: dtach_away
+  duckduckgo:
+    filename: duckduckgo
+    moduls:
+      - HTML::Entities
+      - LWP::UserAgent
+      - URI::Escape
+    selfcheck: 1
+  efnetorg:
+    filename: efnetorg
+  elist:
+    filename: elist
+  eliza:
+    filename: eliza
+  email_msgs:
+    filename: email_msgs
+  email_privmsgs:
+    filename: email_privmsgs
+  emaildb:
+    filename: emaildb
+  emo:
+    filename: emo
+  events:
+    filename: events
+  exec_clean:
+    filename: exec_clean
+  execcmd:
+    filename: execcmd
+  extaway:
+    filename: extaway
+  ez_color:
+    filename: ez_color
+  fakectcp:
+    filename: fakectcp
+  fcountry:
+    filename: fcountry
+  figlet:
+    filename: figlet
+  file:
+    filename: file
+  find:
+    filename: find
+  findbot:
+    filename: findbot
+  fleech:
+    filename: fleech
+  fnotify:
+    filename: fnotify
+  follow:
+    filename: follow
+  foo:
+    filename: foo
+  foreach_user:
+    filename: foreach_user
+  format_identify:
+    filename: format_identify
+  fortune:
+    filename: fortune
+  forward:
+    filename: forward
+  fpaste:
+    filename: fpaste
+    moduls: []
+    selfcheck: 1
+  friends:
+    filename: friends
+  friends_peder:
+    filename: friends_peder
+  friends_shasta:
+    filename: friends_shasta
+  frm_outgmsgs:
+    filename: frm_outgmsgs
+  fserve:
+    filename: fserve
+  fuckem:
+    filename: fuckem
+  fullrain:
+    filename: fullrain
+  fullwidth:
+    filename: fullwidth
+  getop:
+    filename: getop
+  gimmie:
+    filename: gimmie
+  gitscriptassist:
+    filename: gitscriptassist
+  go:
+    filename: go
+  go2:
+    filename: go2
+  google:
+    filename: google
+    moduls: []
+    selfcheck: 1
+  gpgvalidator:
+    filename: gpgvalidator
+  greetignore:
+    filename: greetignore
+  grep:
+    filename: grep
+  grepbans:
+    filename: grepbans
+  gsi:
+    filename: gsi
+  guts:
+    filename: guts
+  hddtemp:
+    filename: hddtemp
+  hello:
+    filename: hello
+  hide:
+    filename: hide
+  hideauth:
+    filename: hideauth
+  hideshow:
+    filename: hideshow
+  highlite:
+    filename: highlite
+  hignore:
+    filename: hignore
+  hilightcmd:
+    filename: hilightcmd
+  hilightwin:
+    filename: hilightwin
+  hilite_url:
+    filename: hilite_url
+  hipchat_complete:
+    filename: hipchat_complete
+  history_search:
+    filename: history_search
+  hitcount:
+    filename: hitcount
+  hl:
+    filename: hl
+  hlbot:
+    filename: hlbot
+  hlscroll:
+    filename: hlscroll
+  hostname:
+    filename: hostname
+  iMPD:
+    filename: iMPD
+  ident:
+    filename: ident
+  identd:
+    filename: identd
+  idletime:
+    filename: idletime
+  ido_switcher:
+    filename: ido_switcher
+  idonkey:
+    filename: idonkey
+  ignore_join_blob:
+    filename: ignore_join_blob
+  ignore_log:
+    filename: ignore_log
+  ignoreoc:
+    filename: ignoreoc
+  ignorsula:
+    filename: ignorsula
+  il:
+    filename: il
+  imdb:
+    filename: imdb
+    moduls:
+      - HTML::Entities
+      - LWP::UserAgent
+    selfcheck: 1
+  intercept:
+    filename: intercept
+  intjoin:
+    filename: intjoin
+  invitejoin:
+    filename: invitejoin
+  ipupdate:
+    filename: ipupdate
+  iquiz:
+    filename: iquiz
+  iraident:
+    filename: iraident
+  irc_chess:
+    filename: irc_chess
+  irccomplete:
+    filename: irccomplete
+  ircgallery:
+    filename: ircgallery
+  ircgmessagenotify:
+    filename: ircgmessagenotify
+  ircops:
+    filename: ircops
+  ircsec:
+    filename: ircsec
+  ircuwhois:
+    filename: ircuwhois
+  irssi-feed:
+    filename: irssi-feed
+  irssiBlaster:
+    filename: irssiBlaster
+  irssi_logger:
+    filename: irssi_logger
+  isbanned:
+    filename: isbanned
+  isdn:
+    filename: isdn
+  itime:
+    filename: itime
+  ixmmsa:
+    filename: ixmmsa
+  joininfo:
+    filename: joininfo
+  jpqnmwin:
+    filename: jpqnmwin
+  jump:
+    filename: jump
+  kban-referrals:
+    filename: kban-referrals
+  kblamehost:
+    filename: kblamehost
+  keepnick:
+    filename: keepnick
+  kenny:
+    filename: kenny
+  kernel:
+    filename: kernel
+  keybinds:
+    filename: keybinds
+  kicks:
+    filename: kicks
+  kill_fake_gets:
+    filename: kill_fake_gets
+  kills:
+    filename: kills
+  kline_warning:
+    filename: kline_warning
+  l33tmusic:
+    filename: l33tmusic
+  lastfm:
+    filename: lastfm
+  lastspoke:
+    filename: lastspoke
+  len:
+    filename: len
+  leodict:
+    filename: leodict
+    moduls:
+      - Mojo::DOM
+      - Mojo::UserAgent
+    selfcheck: 1
+  levelclear:
+    filename: levelclear
+  licq:
+    filename: licq
+  linebuffer:
+    filename: linebuffer
+  linkchan:
+    filename: linkchan
+  listen:
+    filename: listen
+  listsort:
+    filename: listsort
+  loadavg:
+    filename: loadavg
+  localize:
+    filename: localize
+  log2ansi:
+    filename: log2ansi
+  logcompress:
+    filename: logcompress
+  logcompress_perl:
+    filename: logcompress_perl
+  logresume:
+    filename: logresume
+  long_messages:
+    filename: long_messages
+  ls:
+    filename: ls
+  lwho:
+    filename: lwho
+  mail:
+    filename: mail
+  mailcheck_imap:
+    filename: mailcheck_imap
+  mailcheck_mbox_flux:
+    filename: mailcheck_mbox_flux
+  mailcheck_pop3_kimmo:
+    filename: mailcheck_pop3_kimmo
+  mailcount:
+    filename: mailcount
+  mangle:
+    filename: mangle
+  map:
+    filename: map
+  mass_hilight_blocker:
+    filename: mass_hilight_blocker
+  matryoshka:
+    filename: matryoshka
+  matterircd_complete:
+    filename: matterircd_complete
+  merge_resources:
+    filename: merge_resources
+  messages_bottom:
+    filename: messages_bottom
+  mg:
+    filename: mg
+  mh_hold_mode:
+    filename: mh_hold_mode
+  mh_invite:
+    filename: mh_invite
+  mh_sbsplitmode:
+    filename: mh_sbsplitmode
+  mh_sbuserinfo:
+    filename: mh_sbuserinfo
+  mh_secureonlychan_489:
+    filename: mh_secureonlychan_489
+  mh_userstatus:
+    filename: mh_userstatus
+  mh_windowfill:
+    filename: mh_windowfill
+  miodek:
+    filename: miodek
+  mirc_colour_popup:
+    filename: mirc_colour_popup
+  mkick:
+    filename: mkick
+  mldonkey_bandwidth:
+    filename: mldonkey_bandwidth
+  mlock:
+    filename: mlock
+  modelist:
+    filename: modelist
+  modelist-r:
+    filename: modelist-r
+  monitor:
+    filename: monitor
+  mood:
+    filename: mood
+  morse:
+    filename: morse
+  mouse:
+    filename: mouse
+  mouse-awl:
+    filename: mouse-awl
+  mouse_soliton:
+    filename: mouse_soliton
+  mpd:
+    filename: mpd
+  mpg123:
+    filename: mpg123
+  mqtt-notify:
+    filename: mqtt-notify
+  msg2notice:
+    filename: msg2notice
+  msg2notice_regex:
+    filename: msg2notice_regex
+  multipaste:
+    filename: multipaste
+  munge_own_nickname_to_username:
+    filename: munge_own_nickname_to_username
+  my_beep:
+    filename: my_beep
+  mysqlurllogger:
+    filename: mysqlurllogger
+  nact:
+    filename: nact
+  netswitch:
+    filename: netswitch
+  news:
+    filename: news
+  newsline:
+    filename: newsline
+  nickban:
+    filename: nickban
+  nickcolor:
+    filename: nickcolor
+  nickcolor_expando:
+    filename: nickcolor_expando
+  nickcolor_gay:
+    filename: nickcolor_gay
+  nickignore:
+    filename: nickignore
+  nicklist:
+    filename: nicklist
+  nickmix-c0ffee:
+    filename: nickmix-c0ffee
+  nickmix_pasky:
+    filename: nickmix_pasky
+  nickserv:
+    filename: nickserv
+  niq:
+    filename: niq
+  nm:
+    filename: nm
+  nm2:
+    filename: nm2
+  nocaps:
+    filename: nocaps
+  nocollide:
+    filename: nocollide
+  noisyquery:
+    filename: noisyquery
+  nopl:
+    filename: nopl
+  norepeat:
+    filename: norepeat
+  notes:
+    filename: notes
+  noticelogic:
+    filename: noticelogic
+  noticemove:
+    filename: noticemove
+  notifyquit:
+    filename: notifyquit
+  notonline:
+    filename: notonline
+  null:
+    filename: null
+  ogg123:
+    filename: ogg123
+  oidenty:
+    filename: oidenty
+  on:
+    filename: on
+  ontv2:
+    filename: ontv2
+    moduls:
+      - XML::LibXML::Simple
+      - DateTime::Format::Strptime
+      - YAML::XS
+      - DateTime
+    selfcheck: 1
+  oops:
+    filename: oops
+  oopsie:
+    filename: oopsie
+  openurl:
+    filename: openurl
+  operit:
+    filename: operit
+  operview:
+    filename: operview
+  opnotice:
+    filename: opnotice
+  opnotify:
+    filename: opnotify
+  orphamp:
+    filename: orphamp
+  osd:
+    filename: osd
+  ownage:
+    filename: ownage
+  page-c0ffee:
+    filename: page-c0ffee
+  page_reeler:
+    filename: page_reeler
+  pager:
+    filename: pager
+  pangotext:
+    filename: pangotext
+  partial:
+    filename: partial
+  paste-derwan:
+    filename: paste-derwan
+  paste_derwan:
+    filename: paste_derwan
+  paste_huggie:
+    filename: paste_huggie
+  paste_kimmoke:
+    filename: paste_kimmoke
+  pelix:
+    filename: pelix
+  people:
+    filename: people
+  per_window_prompt:
+    filename: per_window_prompt
+  perlalias:
+    filename: perlalias
+  pggb_sound:
+    filename: pggb_sound
+  poison:
+    filename: poison
+  postpone:
+    filename: postpone
+  ppl:
+    filename: ppl
+  print_signals:
+    filename: print_signals
+  procmaillog:
+    filename: procmaillog
+  pushsafer:
+    filename: pushsafer
+  qchallengeauth:
+    filename: qchallengeauth
+  quakequit:
+    filename: quakequit
+  query:
+    filename: query
+  query_whois:
+    filename: query_whois
+  queryresume:
+    filename: queryresume
+  quitmsg:
+    filename: quitmsg
+  quitrand:
+    filename: quitrand
+  quiz:
+    filename: quiz
+  quizgr:
+    filename: quizgr
+  quizmaster:
+    filename: quizmaster
+  quizmaster-fr:
+    filename: quizmaster-fr
+  rainbow:
+    filename: rainbow
+  randaway:
+    filename: randaway
+  randname:
+    filename: randname
+  recentdepart:
+    filename: recentdepart
+  redirect:
+    filename: redirect
+  relm:
+    filename: relm
+  remote:
+    filename: remote
+  reorder:
+    filename: reorder
+  repeat:
+    filename: repeat
+  replace:
+    filename: replace
+  resize_split:
+    filename: resize_split
+  revolve:
+    filename: revolve
+  rhythmbox:
+    filename: rhythmbox
+  rk:
+    filename: rk
+  romaji:
+    filename: romaji
+  romajibind:
+    filename: romajibind
+  rot13:
+    filename: rot13
+  rotator:
+    filename: rotator
+  rud_emotes:
+    filename: rud_emotes
+  savecmdhist:
+    filename: savecmdhist
+  sb_position:
+    filename: sb_position
+  sb_search:
+    filename: sb_search
+  sbclearmatch:
+    filename: sbclearmatch
+  sbmove:
+    filename: sbmove
+  schwaebisch:
+    filename: schwaebisch
+  screen_away:
+    filename: screen_away
+  scriptassist:
+    filename: scriptassist
+  scripthelp:
+    filename: scripthelp
+  scriptinfo:
+    filename: scriptinfo
+  scriptsave:
+    filename: scriptsave
+  scrmable:
+    filename: scrmable
+  scroller:
+    filename: scroller
+  securemsg:
+    filename: securemsg
+  seen:
+    filename: seen
+  send_scroll:
+    filename: send_scroll
+  server_time:
+    filename: server_time
+  servercomplete:
+    filename: servercomplete
+  settingshelp:
+    filename: settingshelp
+  shortenurl:
+    filename: shortenurl
+  shorturl:
+    filename: shorturl
+    moduls:
+      - LWP::Simple
+      - LWP::UserAgent
+      - LWP::Protocol::https
+    selfcheck: 1
+  showhilight:
+    filename: showhilight
+  showhost:
+    filename: showhost
+  showinactive:
+    filename: showinactive
+  showmode:
+    filename: showmode
+  signal_hilight:
+    filename: signal_hilight
+  slack_complete:
+    filename: slack_complete
+  slack_emoji:
+    filename: slack_emoji
+  slack_strip_auto_cc:
+    filename: slack_strip_auto_cc
+  smartfilter:
+    filename: smartfilter
+  smiley:
+    filename: smiley
+  sms:
+    filename: sms
+  smshilight:
+    filename: smshilight
+  snmpup:
+    filename: snmpup
+  spambot:
+    filename: spambot
+  special_complete:
+    filename: special_complete
+  spell:
+    filename: spell
+  spellcheck:
+    filename: spellcheck
+  sping:
+    filename: sping
+  splitlong:
+    filename: splitlong
+  spotify:
+    filename: spotify
+  synccheck:
+    filename: synccheck
+  sysinfo270-irssi:
+    filename: sysinfo270-irssi
+  sysinfo277-irssi:
+    filename: sysinfo277-irssi
+  sysinfo_dg:
+    filename: sysinfo_dg
+  sysinfoplus:
+    filename: sysinfoplus
+  tab_stop:
+    filename: tab_stop
+  tabcompletenick:
+    filename: tabcompletenick
+  talk:
+    filename: talk
+  target:
+    filename: target
+  tb-test:
+    filename: tb-test
+  telegram-notify:
+    filename: telegram-notify
+  test:
+    filename: test
+    moduls:
+      - Devel::Symdump
+    selfcheck: 1
+  thankop:
+    filename: thankop
+  theme:
+    filename: theme
+  thistory:
+    filename: thistory
+  tictactoe:
+    filename: tictactoe
+  timer:
+    filename: timer
+  timezones:
+    filename: timezones
+  tinyurl:
+    filename: tinyurl
+  title:
+    filename: title
+  tlock:
+    filename: tlock
+  tls:
+    filename: tls
+  tmux-nicklist-portable:
+    filename: tmux-nicklist-portable
+  tmux_away:
+    filename: tmux_away
+  toggle_hidelevel:
+    filename: toggle_hidelevel
+  toilet:
+    filename: toilet
+  topics:
+    filename: topics
+  topicsed:
+    filename: topicsed
+  tordetect:
+    filename: tordetect
+  track:
+    filename: track
+  trackbar:
+    filename: trackbar
+  trackbar22:
+    filename: trackbar22
+  tracknick:
+    filename: tracknick
+  translit:
+    filename: translit
+  trigger:
+    filename: trigger
+  trustweb:
+    filename: trustweb
+  twitch_notify:
+    filename: twitch_notify
+  twitter_theme:
+    filename: twitter_theme
+  twprompt:
+    filename: twprompt
+  twsocials:
+    filename: twsocials
+  twtopic:
+    filename: twtopic
+  typofix:
+    filename: typofix
+  u:
+    filename: u
+  uberprompt:
+    filename: uberprompt
+  unicode:
+    filename: unicode
+  unread:
+    filename: unread
+  upgradeinfo:
+    filename: upgradeinfo
+  upsidedown:
+    filename: upsidedown
+  uptime:
+    filename: uptime
+  url_log:
+    filename: url_log
+  urlfeed:
+    filename: urlfeed
+  urlgrab:
+    filename: urlgrab
+  urlinfo:
+    filename: urlinfo
+  urlinfo2:
+    filename: urlinfo2
+  urlplot:
+    filename: urlplot
+  urlwindow:
+    filename: urlwindow
+  usercount:
+    filename: usercount
+  userhost:
+    filename: userhost
+  users:
+    filename: users
+  version-stat:
+    filename: version-stat
+  verstats:
+    filename: verstats
+  vidinfo:
+    filename: vidinfo
+  vowels:
+    filename: vowels
+  wa:
+    filename: wa
+  warnkick:
+    filename: warnkick
+  washnicks:
+    filename: washnicks
+  watch:
+    filename: watch
+  wetter:
+    filename: wetter
+  whitelist:
+    filename: whitelist
+  who-test:
+    filename: who-test
+  whocount:
+    filename: whocount
+  whois:
+    filename: whois
+  whois_hexip:
+    filename: whois_hexip
+  whos:
+    filename: whos
+  wilm:
+    filename: wilm
+  window_switcher:
+    filename: window_switcher
+  winnum:
+    filename: winnum
+  wisestamp:
+    filename: wisestamp
+  wkb:
+    filename: wkb
+  wordcompletition:
+    filename: wordcompletition
+  wordscramble:
+    filename: wordscramble
+  xauth:
+    filename: xauth
+  xchatnickcolor:
+    filename: xchatnickcolor
+  xcmd:
+    filename: xcmd
+  xdcc:
+    filename: xdcc
+  xdcc_autoget:
+    filename: xdcc_autoget
+  xdccget:
+    filename: xdccget
+  xlist:
+    filename: xlist
+  xmms:
+    filename: xmms
+  xmms2:
+    filename: xmms2
+  xmmsinfo:
+    filename: xmmsinfo
+  xmpp-notify:
+    filename: xmpp-notify
+  xqf:
+    filename: xqf
+  ziew:
+    filename: ziew
+selfcheck:
+  - 0x0st
+  - fpaste
+  - ontv2
+  - duckduckgo
+  - google
+  - test
+  - imdb
+  - leodict
+  - chansearch
+  - shorturl
+  - omdb

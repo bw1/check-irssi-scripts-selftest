@@ -23,5 +23,7 @@ jobs:
     - name: init_ontv
       run: ./init_ontv.sh
     - name: check scripts
+      env:
+        sec: ${{ secrets.SETTINGS }}
       run: perl runselfcheck.pl
 

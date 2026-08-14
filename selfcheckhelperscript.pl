@@ -2,6 +2,7 @@ use strict;
 use warnings;
 use YAML qw/LoadFile DumpFile/;
 use Irssi;
+use JSON::PP;
 
 use vars qw($VERSION %IRSSI);
 $VERSION = '0.1';
@@ -17,6 +18,16 @@ $VERSION = '0.1';
 
 my $CURRENT_SCRIPT = $ENV{CURRENT_SCRIPT};
 my (%info, $version, @commands);
+
+if ( exists $ENV{sec} ) {
+	my $rsetting = decode_json(  $ENV{sec});
+	if ( exists $rsetting->{$CURRENT_SCRIPT} ) {
+		foreach my $kn ( keys %{ $rsetting->{$CURRENT_SCRIPT} } ) {
+			Irssi::settings_add_str($CURRENT_SCRIPT, $kn, 
+				$rsetting->{$CURRENT_SCRIPT}->{$kn} );
+		}
+	}
+}
 
 sub myquit {
 	my ( $s )=@_;
