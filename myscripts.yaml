@@ -1149,7 +1149,6 @@ scripts:
   ziew:
     filename: ziew
 selfcheck:
-  - 0x0st
   - fpaste
   - ontv2
   - duckduckgo
