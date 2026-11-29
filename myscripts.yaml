@@ -1,11 +1,5 @@
 ---
 scripts:
-  0x0st:
-    filename: 0x0st
-    moduls:
-      - LWP::UserAgent
-      - HTTP::Request::Common
-    selfcheck: 1
   8-ball:
     filename: 8-ball
   Cirssi:
